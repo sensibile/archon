@@ -57,7 +57,7 @@ defmodule Archon.MixProject do
       {:mint, "~> 1.7"},
       {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
       {:phoenix, "~> 1.8"},
-      {:postgrex, "~> 0.22.4"}
+      {:postgrex, "~> 0.23.0"}
     ]
   end
 end
